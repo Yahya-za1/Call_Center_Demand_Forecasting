@@ -1,0 +1,13 @@
+# Data processing
+pandas
+numpy
+
+# Data visualization
+matplotlib
+
+# Machine learning
+scikit-learn
+
+# Jupyter notebook environment
+jupyter
+ipykernel
