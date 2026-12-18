@@ -60,4 +60,4 @@ Python · Pandas · NumPy · Scikit-learn · Matplotlib · GridSearchCV · Jupyt
 
 ## Project Status
 
-**Completed – Project 1**
+**Completed**
